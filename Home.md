@@ -2,7 +2,7 @@
 
 Bienvenido al Wiki oficial del proyecto **Pediatría App**, un MVP desarrollado como parte del Third Term Project 2025.
 
-Pediatría App es una aplicación móvil diseñada para apoyar a familias y pediatras en el seguimiento del crecimiento, la educación en salud infantil y la comunicación eficiente mediante herramientas digitales modernas.
+Pediatría App es una aplicación móvil diseñada para apoyar a familias en el seguimiento del crecimiento, la educación en salud infantil y la comunicación eficiente mediante herramientas digitales modernas.
 
 Este Wiki contiene toda la documentación del proyecto:
 - Objetivo del MVP
