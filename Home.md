@@ -8,16 +8,12 @@ Este Wiki consolida toda la documentación técnica, funcional y estratégica de
 ---
 
 ## Contenido del Wiki
-- [Definición del Proyecto](#definición-del-proyecto)
-- [Objetivo del MVP](#objetivo-del-mvp)
-- [Criterios de Éxito](#criterios-de-éxito)
-- [User Stories](#user-stories)
-- [Requerimientos](#requerimientos)
-- [Restricciones y Riesgos](#restricciones-y-riesgos)
-- [Diseño UX/UI](#diseño-uxui)
-- [Arquitectura y Desarrollo](#arquitectura-y-desarrollo)
-- [Pruebas con Usuarios](#pruebas-con-usuarios)
-- [Pitch y Modelo de Negocio](#pitch-y-modelo-de-negocio)
+
+1. [Definición del Proyecto](./Definición-del-Proyecto)
+2. [Diseño UX/UI](./Diseño-UX-UI)
+3. [Desarrollo del MVP](./Desarrollo-del-MVP)
+4. [Pruebas con Usuarios](./Pruebas-con-Usuarios)
+5. [Pitch y Modelo de Negocio](./Pitch-y-Modelo-de-Negocio)
 
 ---
 
