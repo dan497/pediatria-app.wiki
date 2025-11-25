@@ -10,10 +10,10 @@ Este Wiki consolida toda la documentación técnica, funcional y estratégica de
 ## Contenido del Wiki
 
 1. [Definición del Proyecto](1.-Definición-del-Proyecto)
-2. [Diseño UX/UI](./Diseño-UX-UI)
-3. [Desarrollo del MVP](./Desarrollo-del-MVP)
-4. [Pruebas con Usuarios](./Pruebas-con-Usuarios)
-5. [Pitch y Modelo de Negocio](./Pitch-y-Modelo-de-Negocio)
+2. [Diseño UX/UI](2.-Diseño-UX-UI)
+3. [Desarrollo del MVP](3.-Desarrollo-del-MVP)
+4. [Pruebas con Usuarios](4.-Pruebas-con-Usuarios)
+5. [Modelo de Negocio](5.-Modelo-de-Negocio)
 
 ---
 
