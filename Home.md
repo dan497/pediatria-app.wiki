@@ -73,7 +73,7 @@ Desarrollar una aplicación funcional que permita:
 
 ## Requerimientos funcionales
 - Autenticación con Firebase (correo y contraseña).
-- Gestión completa de artículos (crear, editar y eliminar).
+- Gestión completa de artículos (crear y eliminar).
 - Comunicación básica por chat entre usuarios y pediatras.
 - Notificaciones locales para artículos nuevos y mensajes.
 - Recomendaciones automáticas según edad.
