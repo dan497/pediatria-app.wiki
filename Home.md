@@ -60,7 +60,7 @@ Desarrollar una aplicación funcional que permita:
 ## Familias
 - Como padre, quiero consultar artículos confiables para entender mejor la salud de mi hijo.
 - Como padre, quiero recibir recomendaciones basadas en la edad del niño.
-- Como padre, quiero resolver dudas mediante un asistente de IA en la app.
+- Como padre, quiero resolver dudas mediante un pediatra profesional.
 
 ## Pediatras
 - Como pediatra, quiero publicar artículos desde la aplicación.
