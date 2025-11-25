@@ -66,7 +66,7 @@ Desarrollar una aplicación funcional que permita:
 - Como pediatra, quiero publicar artículos desde la aplicación.
 - Como pediatra, quiero enviar notificaciones sobre nuevo contenido.
 - Como pediatra, quiero automatizar respuestas frecuentes a las preguntas de usuarios.
-
+- Como pediatra, quiero responder dudas de los usuarios
 ---
 
 # Requerimientos
